@@ -1,0 +1,168 @@
+{
+  "total": 23,
+  "passed": 23,
+  "failed": 0,
+  "results": [
+    {
+      "id": "T1",
+      "name": "Four course cards render from the data array",
+      "expected": "4 cards",
+      "actual": "4 cards",
+      "pass": true
+    },
+    {
+      "id": "T2",
+      "name": "Card grid has three columns",
+      "expected": "3 columns",
+      "actual": "3 columns",
+      "pass": true
+    },
+    {
+      "id": "T3",
+      "name": "Progress value comes from the data model",
+      "expected": "value=62 and ~62% fill",
+      "actual": "value=62, fill=0.62",
+      "pass": true
+    },
+    {
+      "id": "T4",
+      "name": "Tab strip renders one tab per entry",
+      "expected": "3 tabs, activeid=in-progress",
+      "actual": "3 tabs, activeid=in-progress",
+      "pass": true
+    },
+    {
+      "id": "T5",
+      "name": "Overflow triggers carry unique accessible names",
+      "expected": "4 unique labels",
+      "actual": "4 labels, unique=true",
+      "pass": true
+    },
+    {
+      "id": "T6",
+      "name": "Opening a menu closes the previous one",
+      "expected": "1 panel, first aria-expanded=false",
+      "actual": "1 panel(s), expanded=false,true,false,false",
+      "pass": true
+    },
+    {
+      "id": "T7",
+      "name": "Menu panel exposes role=menu with two actions",
+      "expected": "menu + Share/Remove from list",
+      "actual": "Share / Remove from list",
+      "pass": true
+    },
+    {
+      "id": "T8",
+      "name": "Tab switch clears the open menu",
+      "expected": "0 panels",
+      "actual": "0 panel(s)",
+      "pass": true
+    },
+    {
+      "id": "T9",
+      "name": "Saved tab renders its own empty state",
+      "expected": "Saved heading + copy",
+      "actual": "Saved | Your saved courses will appear here. Save a course from its overflow menu to build a study list.",
+      "pass": true
+    },
+    {
+      "id": "T10",
+      "name": "A second message replaces the first in the same toast",
+      "expected": "Resume: Vue 3 + Fluent UI Fundamentals -> UI Accessibility Design",
+      "actual": "Resume: UI Accessibility Design (toasts=1)",
+      "pass": true
+    },
+    {
+      "id": "T11",
+      "name": "Timer restarts for the new message (still visible 1.6 s later)",
+      "expected": "visible at 1.6 s",
+      "actual": "true",
+      "pass": true
+    },
+    {
+      "id": "T12",
+      "name": "Toast clears itself ~2.2 s after the last message",
+      "expected": "gone after 2.5 s",
+      "actual": "gone=true",
+      "pass": true
+    },
+    {
+      "id": "T13",
+      "name": "Enter on the overflow trigger opens the menu",
+      "expected": "1 panel open",
+      "actual": "1 panel(s)",
+      "pass": true
+    },
+    {
+      "id": "T14",
+      "name": "Escape closes the open menu",
+      "expected": "0 panels after Escape",
+      "actual": "0 panel(s)",
+      "pass": true
+    },
+    {
+      "id": "T15",
+      "name": "Below 900 px the grid collapses to one column",
+      "expected": "1 column",
+      "actual": "1 column(s)",
+      "pass": true
+    },
+    {
+      "id": "T16",
+      "name": "Activity panel may shrink at narrow widths",
+      "expected": "min-width: 0px",
+      "actual": "min-width: 0px",
+      "pass": true
+    },
+    {
+      "id": "T17",
+      "name": "Actions stay left-aligned at narrow widths",
+      "expected": "justify-content: flex-start (serialised as flow-start in Chrome)",
+      "actual": "justify-content: flow-start",
+      "pass": true
+    },
+    {
+      "id": "T18",
+      "name": "Toast stays inside a 480 px viewport",
+      "expected": "visible and within the viewport",
+      "actual": "true, inside=true",
+      "pass": true
+    },
+    {
+      "id": "T22",
+      "name": "Header search reports through the dashboard toast",
+      "expected": "Searching: vue",
+      "actual": "Searching: vue",
+      "pass": true
+    },
+    {
+      "id": "T23",
+      "name": "Banner dismiss hides the recommendation",
+      "expected": "banner removed",
+      "actual": "banner removed=true",
+      "pass": true
+    },
+    {
+      "id": "T19",
+      "name": "/my-learning route resolves to the dashboard",
+      "expected": "4 cards",
+      "actual": "4 cards",
+      "pass": true
+    },
+    {
+      "id": "T20",
+      "name": "/register route resolves to the registration screen",
+      "expected": "Create your CourseHub account",
+      "actual": "Create your CourseHub account",
+      "pass": true
+    },
+    {
+      "id": "T21",
+      "name": "No runtime exceptions during the session",
+      "expected": "0 page errors",
+      "actual": "0 errors",
+      "pass": true
+    }
+  ]
+}
