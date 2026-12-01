@@ -113,8 +113,11 @@ Environment: Chrome 143 headless (real GPU-less raster), Windows 11, viewport 14
 
 - **Shared project URL.** Published as a public GitHub repository:
   https://github.com/esywk/my-learning-dashboard — clone it, `npm install`, `npm run dev`.
+  A live build of the same commit is deployed by `.github/workflows/deploy-pages.yml` to
+  https://esywk.github.io/my-learning-dashboard/ (verified HTTP 200; `vite.config.js` uses
+  `base: './'` so the Pages copy resolves its assets).
   (StackBlitz import was tried but its WebSocket channel is unreachable from this network, so the
-  GitHub repository is the shared link.)
+  GitHub repository plus Pages build is the shared link.)
 - **Saved / Completed tabs are empty by design** (the supplied reference has no data for them).
   Their copy lives in `tabMessage`, so wiring real data later means replacing the empty state, not
   the tab logic.
