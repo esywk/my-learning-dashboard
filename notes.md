@@ -111,9 +111,10 @@ Environment: Chrome 143 headless (real GPU-less raster), Windows 11, viewport 14
 
 ## 6. Open items
 
-- **Shared project URL.** The project is a ready Vite workspace and a git repository, but no remote
-  exists. Publishing needs the owner's GitHub / StackBlitz account; the submission placeholder is
-  left in the document.
+- **Shared project URL.** Published as a public GitHub repository:
+  https://github.com/esywk/my-learning-dashboard — clone it, `npm install`, `npm run dev`.
+  (StackBlitz import was tried but its WebSocket channel is unreachable from this network, so the
+  GitHub repository is the shared link.)
 - **Saved / Completed tabs are empty by design** (the supplied reference has no data for them).
   Their copy lives in `tabMessage`, so wiring real data later means replacing the empty state, not
   the tab logic.
